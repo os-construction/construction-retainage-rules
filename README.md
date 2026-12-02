@@ -1,5 +1,7 @@
 # Construction retainage rules by state
 
+Also published on [Hugging Face](https://huggingface.co/datasets/os-construction/construction-retainage-rules) and [Kaggle](https://www.kaggle.com/datasets/osconstruction/construction-retainage-rules-by-us-state); this repository is the canonical copy.
+
 Statutory retainage (retention) caps and release deadlines for public and private construction in selected US states and federal (FAR) contracts, each with its citation and a link to the official text.
 
 **General information, not legal advice.** Summaries are short and leave out exceptions. Only rules confirmed on the official source are listed: a state that is missing has not been verified yet. It doesn't mean the state has no rule.
