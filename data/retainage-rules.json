@@ -1,0 +1,199 @@
+{
+  "disclaimer": "General information, not legal advice. Summaries are short and leave out exceptions; read the statute before relying on a rule.",
+  "checked": "2026-11-12",
+  "source": "https://os.construction/resources/calculators/retainage",
+  "rules": [
+    {
+      "jurisdiction": "Federal (FAR)",
+      "scope": "Federal",
+      "rule": "Retainage only when the contractor has not made satisfactory progress, capped at 10% of the approved estimate and reducible near completion. Retained amounts are paid promptly once contract requirements are complete.",
+      "citation": "FAR 32.103; 52.232-5(e)",
+      "url": "https://www.acquisition.gov/far/32.103",
+      "note": "FAC 2026-01, effective 3/13/2026."
+    },
+    {
+      "jurisdiction": "California",
+      "scope": "Public",
+      "rule": "Retention capped at 5% of each payment and of the contract price, flowing down to subs, unless the awarding body finds before bid that the project is \"substantially complex\".",
+      "citation": "Pub. Contract Code §7201(b)",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PCC&sectionNum=7201",
+      "note": "Read in the Legislature's official bulk data (file dated 2026-11-08)."
+    },
+    {
+      "jurisdiction": "California",
+      "scope": "Public",
+      "rule": "Retention released within 60 days after completion; the agency may withhold 150% of a disputed amount. The prime pays subs their share within 7 days of receiving it.",
+      "citation": "Pub. Contract Code §7107",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PCC&sectionNum=7107",
+      "note": null
+    },
+    {
+      "jurisdiction": "California",
+      "scope": "Private",
+      "rule": "For contracts entered into on or after January 1, 2026, retention is capped at 5% of each payment and of the contract price, flowing down to subs (SB 61). Exceptions: residential projects of four stories or less that are not mixed-use, and a sub that fails to furnish a bond required at bid time. Contracts signed earlier keep their agreed rate. The owner pays retention within 45 days after completion (may withhold 150% of a good-faith disputed amount); the direct contractor pays each sub its share within 10 days of receipt.",
+      "citation": "Civ. Code §8811, §8812, §8814",
+      "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=8811",
+      "note": "Cap added by SB 61 (Stats. 2025, ch. 49). Confirm the exception wording against the enacted text."
+    },
+    {
+      "jurisdiction": "Florida",
+      "scope": "Public",
+      "rule": "Public entities: no more than 5% of each progress payment. Does not apply to contracts of $200,000 or less.",
+      "citation": "Fla. Stat. §255.078",
+      "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0255/Sections/0255.078.html",
+      "note": "The older 10%-until-50% rule was removed; last amended ch. 2023-134."
+    },
+    {
+      "jurisdiction": "Florida",
+      "scope": "Public",
+      "rule": "Local governments: no more than 5% of each progress payment on contracts over $200,000. The balance, including retainage, is due within 20 business days after the punch list is created, less 150% of the cost to complete listed items.",
+      "citation": "Fla. Stat. §218.735(7)–(8)",
+      "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0200-0299/0218/Sections/0218.735.html",
+      "note": null
+    },
+    {
+      "jurisdiction": "Illinois",
+      "scope": "Public",
+      "rule": "Bonded local public works: no more than 10% until 50% complete, then no more than 5%; the same caps apply prime to sub.",
+      "citation": "30 ILCS 550/1",
+      "url": "https://www.ilga.gov/legislation/ilcs/documents/003005500K1.htm",
+      "note": "P.A. 104-168, effective 6/1/2027, extends the cap to most State agencies."
+    },
+    {
+      "jurisdiction": "Illinois",
+      "scope": "Private",
+      "rule": "Up to 10% until 50% complete, then no more than 5%. Excludes contracts using public funds and residential buildings of 12 or fewer units.",
+      "citation": "815 ILCS 603/20",
+      "url": "https://www.ilga.gov/legislation/ilcs/documents/081506030K20.htm",
+      "note": null
+    },
+    {
+      "jurisdiction": "New York",
+      "scope": "Public",
+      "rule": "Municipal public works: no more than 5% of each progress payment (up to 10% only if performance and payment bonds are not required). At substantial completion, the balance less twice the value of remaining items is paid.",
+      "citation": "Gen. Mun. Law §106-b",
+      "url": "https://www.nysenate.gov/legislation/laws/GMU/106-B",
+      "note": null
+    },
+    {
+      "jurisdiction": "New York",
+      "scope": "Private",
+      "rule": "No more than 5% of the contract sum on private projects of $150,000 or more, flowing down to subs. Released within 30 days after final approval of the work, with interest if late.",
+      "citation": "Gen. Bus. Law §756-c",
+      "url": "https://www.nysenate.gov/legislation/laws/GBS/756-C",
+      "note": null
+    },
+    {
+      "jurisdiction": "Pennsylvania",
+      "scope": "Public",
+      "rule": "No more than 10% until 50% complete; then half the retained amount is returned (architect approval, satisfactory progress) and no more than 5% is held. Paid within 45 days after substantial completion, less 1.5× remaining minor items.",
+      "citation": "62 Pa.C.S. §3921(a), §3941(a)",
+      "url": "https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&ttl=62&div=0&chapter=39&section=21&subsctn=0",
+      "note": null
+    },
+    {
+      "jurisdiction": "Pennsylvania",
+      "scope": "Private",
+      "rule": "No percentage cap. Retainage is paid within 30 days after final acceptance; contractors pay subs within 14 days of receiving it. Excludes projects of 6 or fewer residential units.",
+      "citation": "Contractor and Subcontractor Payment Act §9 (73 P.S. §509)",
+      "url": "https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?SESSYR=1994&SESSIND=0&ACTNUM=0007",
+      "note": null
+    },
+    {
+      "jurisdiction": "Texas",
+      "scope": "Public",
+      "rule": "No more than 10% on contracts under $5 million and 5% on $5 million or more (10% for dams). Not held after the work is complete, including the warranty period, except for a bona fide dispute.",
+      "citation": "Gov't Code §2252.032",
+      "url": "https://tcss.legis.texas.gov/resources/GV/htm/GV.2252.htm",
+      "note": "Contracts under $400,000 are exempt (§2252.033)."
+    },
+    {
+      "jurisdiction": "Arizona",
+      "scope": "Public",
+      "rule": "10% of each estimate. At 50% complete, half the retention is paid on request if progress is satisfactory, and no more than 5% is kept from later payments. Paid within 60 days after completion or notice of completion.",
+      "citation": "A.R.S. §34-221(C)",
+      "url": "https://www.azleg.gov/ars/34/00221.htm",
+      "note": null
+    },
+    {
+      "jurisdiction": "Arizona",
+      "scope": "Private",
+      "rule": "No percentage cap: the owner may withhold \"a reasonable amount for retention\". Paid within 7 days after the release-of-retention billing, submitted after substantial completion, is certified and approved.",
+      "citation": "A.R.S. §32-1182(D), (I)",
+      "url": "https://www.azleg.gov/ars/32/01182.htm",
+      "note": null
+    },
+    {
+      "jurisdiction": "Colorado",
+      "scope": "Public",
+      "rule": "On contracts over $150,000, at least 95% of completed work is paid, so up to 5% is withheld until satisfactory completion and final acceptance. Final settlement within 60 days after final acceptance.",
+      "citation": "C.R.S. §24-91-103(1)",
+      "url": "https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-24.pdf",
+      "note": "Checked against the 2024 official (uncertified) printout, the latest available."
+    },
+    {
+      "jurisdiction": "Massachusetts",
+      "scope": "Public",
+      "rule": "Public building contracts: up to 5% of each periodic payment. The balance is due within 65 days after completion or substantial completion, less amounts for claims and unfinished work.",
+      "citation": "M.G.L. c.30 §39K",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30/Section39K",
+      "note": null
+    },
+    {
+      "jurisdiction": "Massachusetts",
+      "scope": "Public",
+      "rule": "Public ways and public works: up to 5% of each periodic payment. Within 65 days after substantial completion, all but 1% of retainage is paid, less the cost of unfinished work.",
+      "citation": "M.G.L. c.30 §39G",
+      "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIII/Chapter30/Section39G",
+      "note": null
+    },
+    {
+      "jurisdiction": "North Carolina",
+      "scope": "Public",
+      "rule": "No retainage if total project costs are under $150,000; otherwise no more than 5%. At 50% complete, with surety consent and satisfactory work, no further retainage. Released within 60 days after the pay request following substantial completion.",
+      "citation": "G.S. 143-134.1(b1)",
+      "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_143/GS_143-134.1.html",
+      "note": "Last amended by S.L. 2026-9."
+    },
+    {
+      "jurisdiction": "Ohio",
+      "scope": "Public",
+      "rule": "Partial payments for labor are at least 96% of approved estimates, so no more than 4% is withheld on labor. Retainage on an accepted major portion is paid within 30 days; the balance within 30 days after final completion.",
+      "citation": "R.C. 153.12(A), 153.13",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-153.12",
+      "note": "153.12 as effective 9/17/2026; 153.13 as effective 9/30/2025."
+    },
+    {
+      "jurisdiction": "Ohio",
+      "scope": "Private",
+      "rule": "No statutory percentage cap. A contractor pays subcontractors their share of retainage within 10 days of receiving it, or sooner if the contract says so; late payment carries 18% a year interest.",
+      "citation": "R.C. 4113.61(A)(3)",
+      "url": "https://codes.ohio.gov/ohio-revised-code/section-4113.61",
+      "note": null
+    },
+    {
+      "jurisdiction": "Oregon",
+      "scope": "Public",
+      "rule": "Up to 5% of each progress payment. After 50% completion the agency may reduce or end retainage for satisfactory work, on written application with surety approval. Paid with final payment; 1.5% a month interest starts 30 days after completion and acceptance.",
+      "citation": "ORS 279C.570(7)–(8)",
+      "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors279c.html",
+      "note": null
+    },
+    {
+      "jurisdiction": "Virginia",
+      "scope": "Public",
+      "rule": "At least 95% of the earned sum is paid when due, so no more than 5% is retained; this extends to subcontracts on public projects. The section sets no release deadline.",
+      "citation": "Va. Code §2.2-4333",
+      "url": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4333/",
+      "note": null
+    },
+    {
+      "jurisdiction": "Washington",
+      "scope": "Public",
+      "rule": "Up to 5% of earned moneys is reserved as a trust fund. The contractor may ask to reduce it to 100% of the remaining work's value. Paid 60 days after all contract work is complete, subject to lien and tax clearances.",
+      "citation": "RCW 60.28.011",
+      "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=60.28.011",
+      "note": null
+    }
+  ]
+}

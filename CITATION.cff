@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it and link to the source page."
+title: "Construction retainage rules by state"
+abstract: "Statutory retainage caps and release deadlines for US public and private construction, with citations."
+type: dataset
+authors:
+  - name: "Construction OS, Inc. (os.construction)"
+    website: "https://os.construction"
+license: CC-BY-4.0
+url: "https://os.construction/resources/calculators/retainage"
+date-released: "2026-11-12"
+keywords:
+  - retainage
+  - retention
+  - construction law
+  - prompt payment
+  - construction
